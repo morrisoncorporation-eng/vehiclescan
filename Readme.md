@@ -24,8 +24,11 @@ A default admin: admin / admin123 (or whatever you chose).
 
 
 Start backend with .env 
+python3 -m dotenv run -- uvicorn main:app --reload --port 8007
 
-uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000
+or normal start
+uvicorn main:app --reload --host 0.0.0.0 --port 8001
+
 
 Start frontend with .env
 
